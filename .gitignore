@@ -1,0 +1,32 @@
+# Залежності
+node_modules/
+
+# Збірки
+dist/
+dist-ssr/
+*.local
+
+# База даних та змінні середовища
+*.db
+*.db-journal
+.env
+
+# Логи
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Редактор та ОС
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
