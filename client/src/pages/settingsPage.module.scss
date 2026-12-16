@@ -1,0 +1,372 @@
+.page {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 32px 24px 56px;
+}
+
+.title {
+  margin: 0 0 24px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.card {
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.cardTitle {
+  margin: 0 0 6px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.cardSubtitle {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.errorBox {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: rgba(248, 113, 113, 0.12);
+  border: 1px solid rgba(248, 113, 113, 0.4);
+  font-size: 0.9rem;
+  color: #fca5a5;
+}
+
+.successBox {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background-color: rgba(34, 197, 94, 0.14);
+  border: 1px solid rgba(34, 197, 94, 0.35);
+  font-size: 0.9rem;
+  color: #86efac;
+}
+
+.themeGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.themeCard {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  padding: 12px;
+  border-radius: 12px;
+  background-color: var(--bg-input);
+  border: 2px solid var(--border-subtle);
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    transform 0.12s ease;
+
+  &:hover {
+    border-color: var(--text-muted);
+    transform: translateY(-1px);
+  }
+}
+
+.themeCardActive {
+  border-color: var(--accent-yellow);
+
+  &:hover {
+    border-color: var(--accent-yellow);
+  }
+}
+
+.themePreview {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.previewTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.previewDots {
+  display: flex;
+  gap: 4px;
+
+  span {
+    width: 7px;
+    height: 7px;
+    border-radius: 9999px;
+    opacity: 0.7;
+  }
+}
+
+.previewPill {
+  width: 34px;
+  height: 9px;
+  border-radius: 9999px;
+}
+
+.previewBox {
+  padding: 8px;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.previewLine {
+  height: 6px;
+  border-radius: 9999px;
+  width: 75%;
+  opacity: 0.85;
+}
+
+.previewButton {
+  height: 10px;
+  width: 45%;
+  border-radius: 9999px;
+}
+
+.themeMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.themeName {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.themeActiveBadge {
+  font-size: 0.72rem;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 9999px;
+  background-color: var(--accent-soft);
+  color: var(--accent-yellow);
+}
+
+.themeDesc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.35;
+}
+
+.folderForm {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.folderInput {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-input);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  outline: none;
+
+  &:focus {
+    border-color: var(--accent-yellow);
+  }
+}
+
+.actionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.primaryButton {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent-yellow);
+  color: var(--accent-text);
+  font-size: 0.86rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background-color: var(--accent-yellow-hover);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+.secondaryButton {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--border-input);
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    border-color: var(--accent-yellow);
+    color: var(--accent-yellow);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+.dangerSoftButton {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(248, 113, 113, 0.35);
+  background-color: rgba(248, 113, 113, 0.1);
+  color: #fca5a5;
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+
+  &:hover:not(:disabled) {
+    background-color: rgba(248, 113, 113, 0.2);
+    border-color: rgba(248, 113, 113, 0.6);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+.folderWarning {
+  margin: 10px 0 0;
+  font-size: 0.83rem;
+  color: #fbbf24;
+}
+
+.settingRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-subtle);
+
+  &:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  &:first-of-type {
+    padding-top: 0;
+  }
+}
+
+.settingText {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+  min-width: 220px;
+}
+
+.settingLabel {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.settingHint {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.switchButton {
+  width: 48px;
+  height: 26px;
+  padding: 3px;
+  border-radius: 9999px;
+  border: 1px solid var(--border-input);
+  background-color: var(--bg-input);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  transition:
+    background-color 0.18s ease,
+    border-color 0.18s ease;
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+  }
+}
+
+.switchButtonActive {
+  background-color: var(--accent-yellow);
+  border-color: var(--accent-yellow);
+}
+
+.switchThumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background-color: var(--text-primary);
+  transition: transform 0.18s ease;
+}
+
+.switchButtonActive .switchThumb {
+  transform: translateX(22px);
+  background-color: var(--accent-text);
+}
+
+.statusBadgeOk {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  background-color: rgba(34, 197, 94, 0.14);
+  color: #86efac;
+}
+
+.statusBadgeWarn {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 9999px;
+  background-color: var(--accent-soft);
+  color: var(--accent-yellow);
+}
+
+@media (max-width: 720px) {
+  .page {
+    padding: 24px 16px 40px;
+  }
+
+  .themeGrid {
+    grid-template-columns: 1fr;
+  }
+}

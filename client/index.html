@@ -1,9 +1,21 @@
 <!doctype html>
-<html lang="en">
+<html lang="uk" translate="no" class="notranslate">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google" content="notranslate" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="256x256" href="/icon-256.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
     <title>Manga Archiver</title>
+    <script>
+      (function () {
+        var saved = localStorage.getItem("manga_archiver_theme");
+        if (saved === "midnight-indigo" || saved === "tokyo-night" || saved === "dark-gold") {
+          document.documentElement.setAttribute("data-theme", saved);
+        }
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>

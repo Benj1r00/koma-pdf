@@ -9,7 +9,13 @@ dist-ssr/
 # База даних та змінні середовища
 *.db
 *.db-journal
+*.db-wal
+*.db-shm
+server/data/
+Downloads/
 .env
+.env.*
+!.env.example
 
 # Логи
 logs
@@ -25,8 +31,13 @@ lerna-debug.log*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
+desktop.ini
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+.prettierignore
+.prettierrc
